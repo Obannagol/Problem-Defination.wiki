@@ -31,3 +31,9 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 |3|Efficiency|Minimum 17 hours per day it should work continuously|
 |4|Environment friendly| Materials used to build, must be non toxic and light weight|
 ## 1.3 Identifying Client's Objectives   
+                                                     Table 3:Objectives identified
+|SI.No| Objectives |
+|------|----------|
+|1|Machine should be fully automatic.|
+|2|Machine should be portable.|
+|3|Machine should be User-friendly.|
