@@ -1,0 +1,23 @@
+# Need statement:
+
+A Belagavi based manufacturing industry requires an Automatic Filling Machine to address challenges related to accuracy and labor costs offering precise filling while reducing labor dependency and maintaining hygiene standards.
+## 1.1 Question and answer
+                                                   Table 1:Questions and answers
+|SI.No|Questions| Answers| Objective/Function/Constraint|
+|-----|----------|------|------------------------------|
+|1|What is the purpose of the machine?|Filling machine| Objective|
+|2|Should the machine be semi-automatic or fully  automatic?|Fully automatic machine| Objective|
+|3|Machine should be portable or fixed?|Portable| Objective|
+|4|What should be the weight of machine?|3.5Kg| Constraint|
+|5|Should the machine be user friendly?|Yes| Objective|
+|6|What should be the colour of machine?|Black| Constraint|
+|7|How much the machine should cost?|Rs.5000|Constraint|
+|8|What is the validity of machine?|5 years| Constraint|
+|9|Should the machine be labour dependent?|No| Function|
+|10|Do you need a rechargeable or else non-rechargeable battery?|Yes| Function|
+|11|How many machine do you require?|Only one| Constraint|
+|12|What should be the size of machine?|4ftx4ftx4ft|Constraint|
+|13|Should the machine be easy to maintain?|Yes| Objective|
+|14|What should be the capacity of machine?|30Kg|Constarint|
+|15|What other extra features do you require?|Touch screen display, Wifi connectivity| Function|
+|16|What is the battery life of machine?|17 hours per day| Constraint|
