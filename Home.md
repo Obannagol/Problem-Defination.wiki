@@ -37,3 +37,24 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 |1|Machine should be fully automatic.|
 |2|Machine should be portable.|
 |3|Machine should be User-friendly.|
+|4|Machine should easy to maintain.|
+|5|Machine purpose is to filling.|
+       
+###  Problem definition version 1.1:-
+The project aims to design,manufacture,and deliver automatic filling machine that is portable, easy to maintain and user friendly.
+
+## 1.4 Identify constraints
+                                                   Table 4:Identified Constraints
+|SI.No| Constraints |
+|-------|--------|
+|1|Machine should be 3.5kg.|
+|2|Dimensions of the machine should be 4ftx4ftx4ft|
+|3|Machine should work at least 17 hours per day(continuously)|
+|4|Machine should fill minimum 30kg or 30 liters|
+|5|Machines validity is 5 years|
+|6|Cost of the machine should be within Rs-5000|
+|7|The colour of the machine should be black|
+
+### Problem defintion version 1.2:-
+The project aims to design, manufacture, and deliver automatic filling machine that is portable, easy to maintain and user friendly, Machine dimension should be 4ftx4ftx4ft,should work continuously at least for 17 hours per day budget to build should not exceed Rs.50000 and its validity should be 5 years. 
+
