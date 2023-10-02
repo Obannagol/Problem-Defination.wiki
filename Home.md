@@ -63,13 +63,13 @@ The project aims to design, manufacture, and deliver automatic filling machine t
                                                  Table 5: Identified Functions
 |SI.No|Functions|
 |-----|---------|
-|1|Fill the bottle.|
+|1|Fill the bottle etc.|
 |2|Filling is done cleanly and accurately.|
 |3|Indicate that process has been completed to the user.|
-|4|Detect the bottle.| 
+|4|Detect the bottle etc.| 
 
 ### Problem definition version 1.3:-
-The project aims to design, manufacture, and deliver automatic filling machine that is portable, easy to maintain and user friendly, Machine dimension should be 4ftx4ftx4ft,should work continuously at least for 17 hours per day budget to build should not exceed Rs.50000 and its validity should be 5 years. Machine should indicate the user after filling accurate amount of liquid in it and it should be done cleanly. 
+The project aims to design, manufacture, and deliver automatic filling machine that is portable, easy to maintain and user friendly, Machine dimension should be 4ftx4ftx4ft,should work continuously at least for 17 hours per day budget to build should not exceed Rs.5000 and its validity should be 5 years. Machine should indicate the user after filling accurate amount of liquid in it and it should be done cleanly. 
 
 
 
