@@ -57,7 +57,7 @@ The project aims to design,manufacture,and deliver automatic filling machine tha
 |7|The colour of the machine should be black.|
 
 ### Problem defintion version 1.2:-
-The project aims to design, manufacture, and deliver automatic filling machine that is portable, easy to maintain and user friendly, Machine dimension should be 4ftx4ftx4ft,should work continuously at least for 17 hours per day budget to build should not exceed Rs.50000 and its validity should be 5 years. 
+The project aims to design, manufacture, and deliver automatic filling machine that is portable, easy to maintain and user friendly, Machine dimension should be 4ftx4ftx4ft,should work continuously at least for 17 hours per day budget to build should not exceed Rs.5000 and its validity should be 5 years. 
 
 ## 1.5 Establish Functions
                                                  Table 5: Identified Functions
